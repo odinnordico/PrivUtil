@@ -59,9 +59,9 @@ test: build test-backend test-frontend
 test-backend: build
 	go test -v -tags=manual -cover ./...
 
-# Run frontend tests (excludes config files and proto)
+# Run frontend tests with the coverage gate enforced (thresholds in web/vitest.config.ts)
 test-frontend: build
-	cd web && npm ci && npm run test
+	cd web && npm ci && npm run test:coverage
 
 # Run tests with coverage reports
 test-coverage: test

@@ -14,7 +14,7 @@ make run            # build and start server
 # Test
 make test           # all tests
 make test-backend   # go test -v -tags=manual -cover ./...
-make test-frontend  # cd web && npm test
+make test-frontend  # cd web && npm run test:coverage (fails below the 60% gate)
 make test-coverage  # HTML coverage reports
 
 # Single Go test
