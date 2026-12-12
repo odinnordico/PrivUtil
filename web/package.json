@@ -15,7 +15,7 @@
   "dependencies": {
     "clsx": "^2.1.1",
     "lucide-react": "^1.28.0",
-    "mermaid": "^11.16.1",
+    "mermaid": "^12.4.1",
     "nice-grpc-common": "^2.0.2",
     "nice-grpc-web": "^3.3.9",
     "react": "^19.2.0",
