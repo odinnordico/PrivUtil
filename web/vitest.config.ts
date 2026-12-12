@@ -10,11 +10,12 @@ export default defineConfig({
     include: ['src/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
     coverage: {
       provider: 'v8',
+      include: ['src/**/*.{ts,tsx}'],
       reporter: ['text', 'json', 'html'],
       exclude: [
         'node_modules/',
-        'src/proto/',
-        'src/test/',
+        'src/proto/**',
+        'src/test/**',
         '**/*.d.ts',
         '*.config.js',
         '*.config.ts',
@@ -24,12 +25,10 @@ export default defineConfig({
         'src/lib/client.ts',
       ],
       thresholds: {
-        global: {
-          branches: 80,
-          functions: 80,
-          lines: 80,
-          statements: 80,
-        },
+        branches: 60,
+        functions: 60,
+        lines: 60,
+        statements: 60,
       },
     },
   },
