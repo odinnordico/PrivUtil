@@ -10,7 +10,7 @@ require (
 	github.com/gorhill/cronexpr v0.0.0-20180427100037-88b0669f7d75
 	github.com/sergi/go-diff v1.4.0
 	github.com/yuin/goldmark v1.8.6
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.62.0
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v3 v3.0.1
@@ -41,8 +41,8 @@ require (
 	github.com/oklog/ulid/v2 v2.1.2
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/rs/cors v1.11.1
-	golang.org/x/net v0.63.0
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0
+	golang.org/x/net v0.65.0
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
 )
